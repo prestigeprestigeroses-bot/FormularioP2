@@ -88,10 +88,8 @@ const BLOQUE_CONFIG = {
   "2": {
     fin_corte: [
       "momentum|na",
-      "momentum|ruso",
       "swan|na",
       "coral reff|na",
-      "coral reff|ruso",
       "hummer|na",
     ],
     nacional: ["momentum", "swan", "coral reff", "hummer"],
@@ -103,9 +101,7 @@ const BLOQUE_CONFIG = {
       "freedom|corto",
       "freedom|ruso",
       "momentum|na",
-      "momentum|ruso",
       "pink floyd|na",
-      "pink floyd|ruso",
     ],
     nacional: ["freedom", "momentum", "pink floyd"],
   },
@@ -154,7 +150,6 @@ const BLOQUE_CONFIG = {
       "freedom|ruso",
       "high magic|na",
       "momentum|na",
-      "momentum|ruso",
       "sommersand|na",
       "star platinum|na",
     ],
