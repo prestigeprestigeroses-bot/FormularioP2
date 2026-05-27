@@ -78,8 +78,8 @@ async function obtenerViajeActivo() {
 // Fin de corte: variedad|tamano
 const BLOQUE_CONFIG = {
   "1": {
-    fin_corte: ["freedom|largo", "freedom|corto", "freedom|ruso"],
-    nacional: ["freedom"],
+    fin_corte: ["pink floyd|na",  "vendela|na"],
+    nacional: ["pink floyd","vendela"],
   },
   "1.1": {
     fin_corte: ["freedom|largo", "freedom|corto", "freedom|ruso"],
