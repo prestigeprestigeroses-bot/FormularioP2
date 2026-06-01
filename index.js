@@ -102,8 +102,11 @@ const BLOQUE_CONFIG = {
       "freedom|ruso",
       "momentum|na",
       "pink floyd|na",
+      "quick sand|na",
+
+
     ],
-    nacional: ["freedom", "momentum", "pink floyd"],
+    nacional: ["freedom", "momentum", "pink floyd", "quick sand"],
   },
 
   "4": {
