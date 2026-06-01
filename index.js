@@ -92,7 +92,7 @@ const BLOQUE_CONFIG = {
       "coral reff|na",
       "hummer|na",
     ],
-    nacional: ["momentum", "swan", "coral reff", "hummera"],
+    nacional: ["momentum", "swan", "coral reff", "hummer"],
   },
 
   "3": {
