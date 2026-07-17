@@ -189,10 +189,10 @@ const BLOQUE_CONFIG = {
     fin_corte: [
       "mondial|na",
       "pink mondial|na",
-      "pink ohora|na",
-      "white ohora|na",
+      "pink ohara|na",
+      "white ohara|na",
     ],
-    nacional: ["mondial", "pink mondial", "pink ohora", "white ohora"],
+    nacional: ["mondial", "pink mondial", "pink ohara", "white ohara"],
   },
 
   "12": {
